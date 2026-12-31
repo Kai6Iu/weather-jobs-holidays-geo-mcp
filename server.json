@@ -7,8 +7,17 @@
     "url": "https://github.com/Kai6Iu/weather-jobs-holidays-geo-mcp",
     "source": "github"
   },
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://kai6iu-api-status-hub.pages.dev/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Kai6Iu/Kai6Iu.github.io/main/icons/15_weather.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
