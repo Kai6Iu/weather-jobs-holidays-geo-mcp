@@ -1,2 +1,33 @@
-# weather-jobs-holidays-geo-mcp
-Zero-dependency MCP Server for Weather/AQI/USGS Earthquakes/NASA Wildfires, Remote Tech Jobs, 115-Country Public Holidays, Postal/Geo, RSS &amp; Barcode/US FDA Recalls
+# Weather + AQI + USGS Earthquakes, Remote Tech Jobs, 115-Country Holidays & Geo MCP Server
+
+Zero-dependency Node.js 18+ **MCP Server** giving Claude Desktop, Cursor, Windsurf, Antigravity & n8n instant access to **8 everyday live-data developer tools** hosted on Cloudflare Global Edge & **RapidAPI Hub** (Free tier + `$2.99–$3.99/mo` PRO):
+
+| Tool | Live Data Source | RapidAPI Hub |
+| :--- | :--- | :--- |
+| `weather_aqi_forecast` / `usgs_earthquakes_live` / `nasa_wildfires_hazards` | Open-Meteo + USGS + NASA EONET | [Subscribe ($2.99/mo)](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index) |
+| `search_remote_tech_jobs` | Remotive + Jobicy live deduplicated remote jobs | [Subscribe ($3.99/mo)](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-remote-tech-jobs-aggregator-search-api) |
+| `add_business_days_115_countries` | Nager.Date 115+ countries public holidays & SLA math | [Subscribe ($2.99/mo)](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-public-holidays-business-days-calculator) |
+| `lookup_postal_zip_60_countries` | Zippopotam 60+ countries + Geocoding + WGS84 distance | [Subscribe ($2.99/mo)](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-postal-zip-code-city-geocoding-distance-api) |
+| `parse_rss_atom_podcast` | Universal RSS 2.0 / Atom / Podcast XML to JSON | [Subscribe ($2.99/mo)](https://rapidapi.com/JackyLiu-boRo32sc0/api/universal-rss-atom-podcast-feed-to-clean-json-api) |
+| `barcode_nutrition_and_fda_recalls` | Open Food Facts + US FDA Drug/Food Safety Recalls | [Subscribe ($3.99/mo)](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api) |
+
+- **20-API Interactive Directory**: https://kai6iu-api-directory.pages.dev/
+- **10 Free Online Interactive Tools**: https://kai6iu-dev-tools.pages.dev/
+
+## Claude Desktop / Cursor / Antigravity Config
+
+```json
+{
+  "mcpServers": {
+    "weather-jobs-holidays-geo": {
+      "command": "node",
+      "args": ["/path/to/weather-jobs-holidays-geo-mcp/index.mjs"],
+      "env": { "RAPIDAPI_KEY": "YOUR_RAPIDAPI_KEY" }
+    }
+  }
+}
+```
+
+## License
+
+MIT License.
