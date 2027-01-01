@@ -34,7 +34,7 @@ MIT License.
 
 ## Free Trial & Unlimited Production Access (`X-RapidAPI-Key`)
 
-- **Free Demo**: Includes **8 free live tool calls per IP per UTC day** (shared across Kai6Iu remote MCP servers) with zero signup required.
+- **Free Demo**: Includes **6 free live tool calls per IP per UTC day for this server** with zero signup required.
 - **Unlimited Production PRO ($2.99–$3.99/mo)**: Subscribe on [RapidAPI Hub](https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index) and pass your key via `X-RapidAPI-Key` (or `Authorization: Bearer <KEY>`) so every production call routes directly through RapidAPI metered billing.
 - **Server Card**: `https://kai6iu-mcp-weather-geo.pages.dev/.well-known/mcp/server-card.json` · [All 20 APIs & 8 MCP Servers](https://kai6iu.github.io/)
 
