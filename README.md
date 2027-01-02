@@ -50,3 +50,12 @@ MIT License.
   }
 }
 ```
+
+## Verified on Glama & MCP Inspector
+
+[![weather-jobs-holidays-geo-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/weather-jobs-holidays-geo-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kai6Iu/weather-jobs-holidays-geo-mcp)
+
+Try this server directly on [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/weather-jobs-holidays-geo-mcp) to:
+- browse all available tools and check the live quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+- **Glama Server Listing**: [View on Glama](https://glama.ai/mcp/servers/Kai6Iu/weather-jobs-holidays-geo-mcp)
